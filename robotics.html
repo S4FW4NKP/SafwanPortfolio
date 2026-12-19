@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robotics | Safwan K P</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        try {
+            if (localStorage.getItem("portfolio-theme") === "dark") {
+                document.documentElement.classList.add("dark-theme");
+            }
+        } catch (error) {}
+    </script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">SAFWAN K P<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="timeline.html">Timeline</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">☾ Dark</button>
+    </nav>
+</header>
+
+<main class="page-container">
+    <section class="page-heading">
+        <p class="eyebrow">PROJECT CATEGORY / 02</p>
+        <h1>Robotics</h1>
+        <p>Designing mechanical systems for intelligent machines.</p>
+    </section>
+
+    <section class="project-intro">
+        <h2>Robotic Systems & Development</h2>
+        <p>
+            My robotics work includes mobile rover development,
+            robotic arm design, mechanical integration, CAD modelling
+            and rapid prototyping.
+        </p>
+    </section>
+
+    <section class="gokart-album robotics-album" aria-labelledby="robotics-album-title">
+        <div class="gokart-album-heading">
+            <div>
+                <p class="eyebrow">PROJECT ALBUM</p>
+                <h2 id="robotics-album-title">Team Srishti Gallery</h2>
+            </div>
+            <p class="gokart-counter robotics-counter" aria-live="polite"></p>
+        </div>
+
+        <p class="gokart-instruction">Click the right side to move forward or the left side to go backward.</p>
+
+        <div class="gokart-stack robotics-stack">
+            <button class="gokart-card robotics-card" type="button" data-caption="RV26 rover CAD model" aria-label="Move to next robotics photo">
+                <img src="images/cad-models/RV26.JPG" alt="CAD model of the RV26 rover">
+            </button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Team Srishti group" aria-label="Move to next robotics photo">
+                <img src="images/robotics/team_srishti/group.jpg" alt="Team Srishti group">
+            </button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Rover team" aria-label="Move to next robotics photo">
+                <img src="images/robotics/team_srishti/rover_team.jpg" alt="Rover team">
+            </button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Team meeting" aria-label="Move to next robotics photo">
+                <img src="images/robotics/team_srishti/meet.jpg" alt="Team meeting">
+            </button>
+            <button class="gokart-card robotics-card" type="button" data-caption="IISc visit" aria-label="Move to next robotics photo">
+                <img src="images/robotics/team_srishti/iisc.jpg" alt="IISc visit">
+            </button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Alumni team" aria-label="Move to next robotics photo">
+                <img src="images/robotics/team_srishti/alumni.jpg" alt="Alumni team">
+            </button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Team Srishti" aria-label="Move to next robotics photo">
+                <img src="images/robotics/team_srishti/team.jpg" alt="Team Srishti">
+            </button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Robotics rover" aria-label="Move to next robotics photo">
+                <img src="images/robotics/team_srishti/robots.jpg" alt="Robotics rover">
+            </button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Rover v1" aria-label="Move to next robotics photo">
+                <img src="images/robotics/team_srishti/rover_v1.JPG" alt="Rover v1">
+            </button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Rover development" aria-label="Move to next robotics photo">
+                <img src="images/robotics/team_srishti/rover_me.JPG" alt="Rover development">
+            </button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Tracked rover" aria-label="Move to next robotics photo">
+                <img src="images/robotics/team_srishti/trackk_rover.jpg" alt="Tracked rover">
+            </button>
+            <button class="gokart-card robotics-card" type="button" data-caption="RV26 rover" aria-label="Move to next robotics photo">
+                <img src="images/robotics/team_srishti/rv26.jpeg" alt="RV26 rover">
+            </button>
+        </div>
+    </section>
+
+    <section class="project-intro">
+        <h2>Areas of Work</h2>
+        <ul class="detail-list">
+            <li>Mobile rover mechanical design and development.</li>
+            <li>Six-degree-of-freedom robotic arm design.</li>
+            <li>Drone mechanical components and 3D-printed parts.</li>
+            <li>CAD modelling, structural analysis and prototyping.</li>
+        </ul>
+    </section>
+
+    <a href="projects.html" class="text-link">← Back to projects</a>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Muhammed Safwan K P. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

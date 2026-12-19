@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Safwan K P</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        try {
+            if (localStorage.getItem("portfolio-theme") === "dark") {
+                document.documentElement.classList.add("dark-theme");
+            }
+        } catch (error) {}
+    </script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">SAFWAN K P<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="timeline.html">Timeline</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">☾ Dark</button>
+    </nav>
+</header>
+
+<main class="page-container">
+    <section class="page-heading">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h1>Let's Connect</h1>
+        <p>Have an engineering project, opportunity or idea? Feel free to reach out.</p>
+    </section>
+
+    <section class="contact-grid">
+        <article class="contact-card">
+            <span class="contact-symbol">✉</span>
+            <h2>Email</h2>
+            <p>For professional enquiries and collaborations.</p>
+            <a href="mailto:muhammedsafwan23456@gmail.com" class="text-link">
+                muhammedsafwan23456@gmail.com
+            </a>
+        </article>
+
+        <article class="contact-card">
+            <span class="contact-symbol">in</span>
+            <h2>LinkedIn</h2>
+            <p>Connect with me professionally.</p>
+            <a href="https://www.linkedin.com/in/muhammed-safwan-k-p"
+               target="_blank" rel="noopener noreferrer" class="text-link">
+                Visit LinkedIn →
+            </a>
+        </article>
+    </section>
+
+    <section class="contact-message">
+        <h2>Interested in working together?</h2>
+        <p>
+            I am always interested in connecting with people working in
+            mechanical design, motorsports, robotics and engineering.
+        </p>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Muhammed Safwan K P. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Muhammed Safwan K P</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        try {
+            if (localStorage.getItem("portfolio-theme") === "dark") {
+                document.documentElement.classList.add("dark-theme");
+            }
+        } catch (error) {}
+    </script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">MUHAMMED SAFWAN K P<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="timeline.html">Timeline</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">☾ Dark</button>
+    </nav>
+</header>
+
+<main class="page-container">
+    <section class="page-heading">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h1>Engineering Is My Passion</h1>
+        <p>Turning ideas into practical mechanical solutions.</p>
+    </section>
+
+    <section class="about-layout">
+        <div class="about-image">
+            <img src="images/self.png" alt="Muhammed Safwan K P">
+        </div>
+
+        <div class="about-content">
+            <h2>Hello, I'm Safwan.</h2>
+            <p>
+                I am a Mechanical Engineering graduate passionate about
+                mechanical design, motorsports and robotics.
+            </p>
+            <p>
+                My interest in design engineering began with exploring
+                how machines work and how engineering ideas can become
+                real products. Through projects and competitions, I have
+                developed experience in CAD modelling, structural analysis,
+                prototyping and mechanical development.
+            </p>
+            <p>
+                I enjoy working on challenging engineering problems,
+                learning new technologies and building practical solutions.
+                My long-term ambition is to contribute to the development
+                of exceptional performance vehicles and advanced robotic systems.
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <p class="eyebrow">MY INTERESTS</p>
+        <h2>What Drives Me</h2>
+
+        <div class="expertise-grid">
+            <article class="expertise-card">
+                <span class="card-number">01</span>
+                <h3>Motorsports</h3>
+                <p>Vehicle dynamics, chassis design and performance engineering.</p>
+            </article>
+
+            <article class="expertise-card">
+                <span class="card-number">02</span>
+                <h3>Robotics</h3>
+                <p>Robotic mechanisms, mobile platforms and intelligent machines.</p>
+            </article>
+
+            <article class="expertise-card">
+                <span class="card-number">03</span>
+                <h3>CAD & CAE</h3>
+                <p>Design, simulation and engineering validation.</p>
+            </article>
+
+            <article class="expertise-card">
+                <span class="card-number">04</span>
+                <h3>Manufacturing</h3>
+                <p>Prototyping, fabrication and 3D printing.</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Muhammed Safwan K P. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

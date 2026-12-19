@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A dated timeline of Muhammed Safwan K P's education, engineering projects, experience and achievements.">
+    <title>Timeline | Safwan K P</title>
+    <link rel="stylesheet" href="style.css?v=metallic-gears-v2">
+    <script>
+        try {
+            if (localStorage.getItem("portfolio-theme") === "dark") {
+                document.documentElement.classList.add("dark-theme");
+            }
+        } catch (error) {}
+    </script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">SAFWAN K P<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="timeline.html" class="active">Timeline</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">☾ Dark</button>
+    </nav>
+</header>
+
+<main class="page-container timeline-page">
+    <section class="timeline-hero">
+        <div>
+            <p class="eyebrow">THE JOURNEY SO FAR / 2022—2026</p>
+            <h1>Built one milestone at a time.</h1>
+            <p>
+                A timeline of the engineering work, teams, learning and recognition
+                that have shaped my path in mechanical design.
+            </p>
+            <a class="text-link" href="resume.html">View the full resume →</a>
+        </div>
+        <button class="timeline-hero-mark" type="button" aria-label="Start the orbit animation" aria-pressed="false">
+            <span class="timeline-orbit timeline-orbit-one"></span>
+            <span class="timeline-orbit timeline-orbit-two"></span>
+            <span class="timeline-orbit timeline-orbit-three"></span>
+            <span class="timeline-mark-core" aria-hidden="true">
+                <span class="timeline-core-gear timeline-core-gear-large"></span>
+                <span class="timeline-core-gear timeline-core-gear-small"></span>
+            </span>
+            <span class="timeline-mark-label" aria-hidden="true">DESIGN<br>TO REALITY</span>
+            <span class="timeline-mark-hint" aria-hidden="true">Click to orbit</span>
+        </button>
+    </section>
+
+    <section class="timeline-controls" aria-label="Timeline controls">
+        <div class="timeline-control-row">
+            <div class="timeline-filters" role="group" aria-label="Filter timeline">
+                <button class="timeline-filter is-active" type="button" data-timeline-filter="all" aria-pressed="true">Everything</button>
+                <button class="timeline-filter" type="button" data-timeline-filter="education" aria-pressed="false">Education</button>
+                <button class="timeline-filter" type="button" data-timeline-filter="project" aria-pressed="false">Projects</button>
+                <button class="timeline-filter" type="button" data-timeline-filter="experience" aria-pressed="false">Experience</button>
+                <button class="timeline-filter" type="button" data-timeline-filter="achievement" aria-pressed="false">Awards</button>
+            </div>
+            <p class="timeline-result-count" aria-live="polite">14 milestones</p>
+        </div>
+
+        <div class="timeline-year-row">
+            <span>JUMP TO</span>
+            <div class="timeline-years" role="group" aria-label="Jump to year">
+                <button type="button" data-year-target="2022" aria-pressed="false">2022</button>
+                <button type="button" data-year-target="2023" aria-pressed="false">2023</button>
+                <button type="button" data-year-target="2024" aria-pressed="false">2024</button>
+                <button type="button" data-year-target="2025" aria-pressed="false">2025</button>
+                <button type="button" data-year-target="2026" aria-pressed="false">2026</button>
+            </div>
+            <div class="timeline-progress" role="progressbar" aria-label="Timeline reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <div class="timeline-years-list">
+        <section class="timeline-year" id="timeline-2022" data-timeline-year="2022" aria-labelledby="year-title-2022">
+            <h2 class="timeline-year-title" id="year-title-2022"><span>2022</span><small>Foundations & first builds</small></h2>
+            <ol class="timeline-entries">
+                <li class="timeline-entry" data-category="education">
+                    <time class="timeline-date" datetime="2022">2022–2026</time>
+                    <article class="timeline-card">
+                        <span class="timeline-card-label">EDUCATION</span>
+                        <h3>B.Tech in Mechanical Engineering</h3>
+                        <p>APJ Abdul Kalam Technological University, Kerala.</p>
+                        <span class="timeline-card-tag">Undergraduate degree</span>
+                    </article>
+                </li>
+                <li class="timeline-entry" data-category="experience">
+                    <time class="timeline-date" datetime="2022-10">Oct 2022</time>
+                    <article class="timeline-card">
+                        <span class="timeline-card-label">DESIGN & BUILD · TEAM INFERNO</span>
+                        <h3>Gokart design specialist</h3>
+                        <p>Led the gokart mechanical-design sub-team, built the full CAD model and used FEA-based optimisation to support fabrication.</p>
+                        <a class="timeline-card-link" href="motorsports.html">See the gokart project →</a>
+                    </article>
+                </li>
+            </ol>
+        </section>
+
+        <section class="timeline-year" id="timeline-2023" data-timeline-year="2023" aria-labelledby="year-title-2023">
+            <h2 class="timeline-year-title" id="year-title-2023"><span>2023</span><small>Robotics takes shape</small></h2>
+            <ol class="timeline-entries">
+                <li class="timeline-entry" data-category="achievement">
+                    <time class="timeline-date" datetime="2023">2023</time>
+                    <article class="timeline-card timeline-card-award">
+                        <span class="timeline-card-label">COMPETITION · FMAE</span>
+                        <h3>Second place · Gokart DDC</h3>
+                        <p>Recognised at the Gokart Design & Development Challenge.</p>
+                    </article>
+                </li>
+                <li class="timeline-entry" data-category="achievement">
+                    <time class="timeline-date" datetime="2023">2023</time>
+                    <article class="timeline-card timeline-card-award">
+                        <span class="timeline-card-label">COMPETITION · ISNEE</span>
+                        <h3>Fourth place · Design Concept Challenge</h3>
+                        <p>A national design-concept competition result.</p>
+                    </article>
+                </li>
+                <li class="timeline-entry" data-category="experience">
+                    <time class="timeline-date" datetime="2023-12">Dec 2023</time>
+                    <article class="timeline-card">
+                        <span class="timeline-card-label">ROBOTIC ARM LEAD · TEAM SRISHTI</span>
+                        <h3>Designing for rover missions</h3>
+                        <p>Led robotic-arm design for European Rover Challenge missions, developed high-torque cycloidal gearboxes and prepared assemblies for URDF.</p>
+                        <a class="timeline-card-link" href="robotics.html">Explore robotics →</a>
+                    </article>
+                </li>
+                <li class="timeline-entry" data-category="project">
+                    <time class="timeline-date" datetime="2023">2023–2024</time>
+                    <article class="timeline-card">
+                        <span class="timeline-card-label">SPACE ROVER PROTOTYPE</span>
+                        <h3>From rover CAD to real hardware</h3>
+                        <p>Designed chassis, suspension and wheel modules, then manufactured and integrated the rover for testing.</p>
+                        <a class="timeline-card-link" href="robotics.html">View rover work →</a>
+                    </article>
+                </li>
+            </ol>
+        </section>
+
+        <section class="timeline-year" id="timeline-2024" data-timeline-year="2024" aria-labelledby="year-title-2024">
+            <h2 class="timeline-year-title" id="year-title-2024"><span>2024</span><small>Design meets the field</small></h2>
+            <ol class="timeline-entries">
+                <li class="timeline-entry" data-category="achievement">
+                    <time class="timeline-date" datetime="2024">2024</time>
+                    <article class="timeline-card timeline-card-award">
+                        <span class="timeline-card-label">COMPETITION · FMAE</span>
+                        <h3>First place · Gokart Design & Development Challenge</h3>
+                        <p>A top finish after a season of design, optimisation and fabrication.</p>
+                    </article>
+                </li>
+                <li class="timeline-entry" data-category="project">
+                    <time class="timeline-date" datetime="2024">2024</time>
+                    <article class="timeline-card">
+                        <span class="timeline-card-label">AUTONOMOUS AGRICULTURE</span>
+                        <h3>Modular rover platform</h3>
+                        <p>Modelled a modular agricultural rover with attention to wheelbase, weight balance and serviceability.</p>
+                        <a class="timeline-card-link" href="cad-models.html">See CAD models →</a>
+                    </article>
+                </li>
+                <li class="timeline-entry" data-category="project">
+                    <time class="timeline-date" datetime="2024">2024</time>
+                    <article class="timeline-card">
+                        <span class="timeline-card-label">AMBER · MEDICAL DEVICE</span>
+                        <h3>Ergonomic portable-device assemblies</h3>
+                        <p>Designed ergonomic CAD assemblies for a portable medical device.</p>
+                        <a class="timeline-card-link" href="cad-models.html">Explore CAD work →</a>
+                    </article>
+                </li>
+                <li class="timeline-entry" data-category="experience">
+                    <time class="timeline-date" datetime="2024-12">Dec 2024</time>
+                    <article class="timeline-card">
+                        <span class="timeline-card-label">MECHANICAL DESIGN ENGINEERING INTERN · IISc</span>
+                        <h3>Gearbox & autonomous platform design</h3>
+                        <p>Designed and analysed a double-stage planetary gearbox and a four-wheel robot platform; prepared CAD, CAE and URDF deliverables.</p>
+                    </article>
+                </li>
+            </ol>
+        </section>
+
+        <section class="timeline-year" id="timeline-2025" data-timeline-year="2025" aria-labelledby="year-title-2025">
+            <h2 class="timeline-year-title" id="year-title-2025"><span>2025</span><small>New systems, new challenges</small></h2>
+            <ol class="timeline-entries">
+                <li class="timeline-entry" data-category="project">
+                    <time class="timeline-date" datetime="2025">2025</time>
+                    <article class="timeline-card">
+                        <span class="timeline-card-label">SAE DRONE DEVELOPMENT CHALLENGE</span>
+                        <h3>Mechanical design for flight</h3>
+                        <p>Designed a lightweight drone frame, ran vibration and load-path studies, and supported composite fabrication.</p>
+                        <a class="timeline-card-link" href="cad-models.html">Browse the model library →</a>
+                    </article>
+                </li>
+                <li class="timeline-entry" data-category="achievement">
+                    <time class="timeline-date" datetime="2025">2025</time>
+                    <article class="timeline-card timeline-card-award">
+                        <span class="timeline-card-label">CAD COMPETITION · NIT CALICUT</span>
+                        <h3>First place</h3>
+                        <p>Recognised for CAD design at the NIT Calicut competition.</p>
+                    </article>
+                </li>
+            </ol>
+        </section>
+
+        <section class="timeline-year" id="timeline-2026" data-timeline-year="2026" aria-labelledby="year-title-2026">
+            <h2 class="timeline-year-title" id="year-title-2026"><span>2026</span><small>Building toward autonomy</small></h2>
+            <ol class="timeline-entries">
+                <li class="timeline-entry" data-category="experience">
+                    <time class="timeline-date" datetime="2026-01">Jan–May 2026</time>
+                    <article class="timeline-card">
+                        <span class="timeline-card-label">MECHANICAL DESIGN ENGINEERING INTERN · IISc</span>
+                        <h3>Mini rover for autonomous path planning</h3>
+                        <p>Designed and analysed a mini rover for autonomous path-planning tasks, and prepared CAD, CAE and URDF deliverables.</p>
+                    </article>
+                </li>
+                <li class="timeline-entry" data-category="achievement">
+                    <time class="timeline-date" datetime="2026">2026</time>
+                    <article class="timeline-card timeline-card-award">
+                        <span class="timeline-card-label">INTERNATIONAL ROVER CHALLENGE</span>
+                        <h3>22nd place</h3>
+                        <p>A milestone for the team in an international rover competition.</p>
+                        <a class="timeline-card-link" href="robotics.html">Explore robotics →</a>
+                    </article>
+                </li>
+            </ol>
+        </section>
+    </div>
+
+    <p class="timeline-source-note">
+        Dates and milestones are transcribed from the supplied resume; where the resume gives only a year or month, no more precise date is implied.
+        <a href="documents/Muhammed-Safwan-Resume.pdf" target="_blank" rel="noopener noreferrer">Open the resume PDF →</a>
+    </p>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Muhammed Safwan K P. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js?v=metallic-gears-v2"></script>
+</body>
+</html>

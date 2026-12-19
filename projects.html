@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Safwan K P</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        try {
+            if (localStorage.getItem("portfolio-theme") === "dark") {
+                document.documentElement.classList.add("dark-theme");
+            }
+        } catch (error) {}
+    </script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">SAFWAN K P<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="timeline.html">Timeline</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">☾ Dark</button>
+    </nav>
+</header>
+
+<main class="page-container">
+    <section class="page-heading">
+        <p class="eyebrow">MY WORK</p>
+        <h1>Projects & Engineering</h1>
+        <p>Explore my work in motorsports, robotics and mechanical design.</p>
+        <a class="text-link" href="timeline.html">Explore my career timeline →</a>
+    </section>
+
+    <section class="album-grid">
+        <a href="motorsports.html" class="album-card">
+            <img src="images/motorsports/gokart/gokart_v1.JPG" alt="Motorsports project">
+            <div class="album-content">
+                <p class="eyebrow">01 / VEHICLE ENGINEERING</p>
+                <h2>Motorsports</h2>
+                <p>
+                    Gokart design, chassis development, CAD modelling,
+                    FEA and vehicle testing.
+                </p>
+                <div class="tags">
+                    <span>SolidWorks</span>
+                    <span>ANSYS</span>
+                    <span>Vehicle Design</span>
+                </div>
+                <span class="text-link">Explore projects →</span>
+            </div>
+        </a>
+
+        <a href="robotics.html" class="album-card">
+            <img src="images/cad-models/RV26.JPG" alt="CAD model of the RV26 rover">
+            <div class="album-content">
+                <p class="eyebrow">02 / ROBOTIC SYSTEMS</p>
+                <h2>Robotics</h2>
+                <p>
+                    Mobile rovers, robotic arms, mechanical systems
+                    and robotics development.
+                </p>
+                <div class="tags">
+                    <span>Mechanical Design</span>
+                    <span>CAD</span>
+                    <span>Prototyping</span>
+                </div>
+                <span class="text-link">Explore projects →</span>
+            </div>
+        </a>
+
+        <a href="cad-models.html" class="album-card cad-album-link">
+            <img src="images/cad-models/gokart%204.png" alt="Red Team Inferno gokart CAD model">
+            <div class="album-content">
+                <p class="eyebrow">03 / DIGITAL DESIGN STUDIO</p>
+                <h2>CAD Models</h2>
+                <p>
+                    A visual library of vehicle concepts, rover platforms,
+                    robotics and mechanical designs.
+                </p>
+                <div class="tags">
+                    <span>15 Models</span>
+                    <span>SolidWorks</span>
+                    <span>Fusion 360</span>
+                </div>
+                <span class="text-link">Open the model gallery →</span>
+            </div>
+        </a>
+
+        <a href="cad-models.html#lamborghini-viewer" class="album-card">
+            <img src="images/cad-models/img4%20%284%29.jpg" alt="Lamborghini Aventador CAD model">
+            <div class="album-content">
+                <p class="eyebrow">04 / AUTOMOTIVE CAD</p>
+                <h2>Lamborghini Aventador</h2>
+                <p>
+                    Explore the color-preserved GLB in an interactive 3D viewer
+                    that rotates when you click/touch and drag.
+                </p>
+                <div class="tags">
+                    <span>GLB · 2.4 MB</span>
+                    <span>3D Model</span>
+                    <span>Interactive</span>
+                </div>
+                <span class="text-link">Open the 3D model →</span>
+            </div>
+        </a>
+
+        <a href="cad-models.html#automouse-drone-viewer" class="album-card">
+            <img src="images/cad-models/img4%20%285%29.jpg" alt="Automouse drone CAD model">
+            <div class="album-content">
+                <p class="eyebrow">05 / AERIAL SYSTEMS</p>
+                <h2>Automouse Drone</h2>
+                <p>
+                    Explore the color-preserving drone GLB in the interactive 3D viewer.
+                </p>
+                <div class="tags">
+                    <span>GLB · 4.8 MB</span>
+                    <span>3D Model</span>
+                    <span>Interactive</span>
+                </div>
+                <span class="text-link">Open the 3D model →</span>
+            </div>
+        </a>
+
+        <a href="cad-models.html#kart-viewer" class="album-card">
+            <img src="images/cad-models/gokart%204.png" alt="Team Inferno Go-Kart CAD model">
+            <div class="album-content">
+                <p class="eyebrow">06 / MOTORSPORTS</p>
+                <h2>Team Inferno Go-Kart</h2>
+                <p>
+                    Explore the kart GLB in the interactive 3D viewer with its original materials.
+                </p>
+                <div class="tags">
+                    <span>GLB · 6.3 MB</span>
+                    <span>3D Model</span>
+                    <span>Interactive</span>
+                </div>
+                <span class="text-link">Open the 3D model →</span>
+            </div>
+        </a>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Muhammed Safwan K P. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

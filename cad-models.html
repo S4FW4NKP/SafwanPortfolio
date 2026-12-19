@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore mechanical design, vehicle, rover, drone and robotics CAD models by Muhammed Safwan K P.">
+    <title>CAD Models | Safwan K P</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+            }
+        }
+    </script>
+    <script>
+        try {
+            if (localStorage.getItem("portfolio-theme") === "dark") {
+                document.documentElement.classList.add("dark-theme");
+            }
+        } catch (error) {}
+    </script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">SAFWAN K P<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="timeline.html">Timeline</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">☾ Dark</button>
+    </nav>
+</header>
+
+<main class="page-container cad-page">
+    <section class="page-heading cad-page-heading">
+        <p class="eyebrow">DIGITAL DESIGN STUDIO / 03</p>
+        <h1>CAD Models</h1>
+        <p>From the first sketch to a machine you can build. Browse selected mechanical concepts, vehicle platforms and robotic systems.</p>
+        <a class="text-link" href="projects.html">← Back to projects</a>
+    </section>
+
+    <section class="cad-feature" aria-labelledby="cad-feature-title">
+        <div class="cad-feature-copy">
+            <p class="eyebrow">DESIGN / ANALYSE / BUILD</p>
+            <h2 id="cad-feature-title">Ideas, shaped in 3D.</h2>
+            <p>
+                A growing collection of CAD work across motorsports, mobile robotics,
+                aerial systems and mechanical design. Open any model for a closer look.
+            </p>
+            <div class="cad-feature-stats" aria-label="Gallery details">
+                <div><strong>15</strong><span>models</span></div>
+                <div><strong>05</strong><span>disciplines</span></div>
+                <div><strong>01</strong><span>design mindset</span></div>
+            </div>
+        </div>
+        <div class="cad-feature-art">
+            <img src="images/cad-models/gokart%204.png" alt="Red Team Inferno gokart CAD render">
+            <div class="cad-feature-caption">
+                <span>FEATURED MODEL</span>
+                <strong>Team Inferno · Gokart</strong>
+            </div>
+            <span class="cad-art-index" aria-hidden="true">01</span>
+        </div>
+    </section>
+
+    <section class="cad-interactive" id="lamborghini-viewer" data-model-src="cad/lembo_avndr_.glb" data-model-size="2.4 MB" aria-labelledby="cad-interactive-title">
+        <div class="cad-interactive-copy">
+            <p class="eyebrow">INTERACTIVE CAD / AUTOMOTIVE DESIGN</p>
+            <h2 id="cad-interactive-title">Lamborghini Aventador</h2>
+            <p>
+                Explore the color-preserved GLB model with its original materials
+                and textures. Drag to rotate; pinch to zoom on touchscreens or scroll to zoom.
+            </p>
+            <div class="cad-viewer-actions">
+                <button class="button cad-load-button" type="button">Load 3D model</button>
+                <a class="button button-outline" href="https://viewer.autodesk.com/id/dXJuOmFkc2sub2JqZWN0czpvcy5vYmplY3RzOm9zLm9iamVjdDphMzYwdmlld2VyLXByb3RlY3RlZC90MTc5NzYxODAxOF9iNmZkNDNiNS0yMjNjLTRmNDgtYmRkZi04YmZkZGYzMzY1ZTAuc3RlcA?model=owned&amp;sheetId=MzRiNjcwZjEtMTFhNy00Y2JhLTlhM2UtNWM3MjMzNjQzMzA1" target="_blank" rel="noopener noreferrer">
+                    Open STEP in Autodesk Viewer ↗
+                </a>
+            </div>
+            <p class="cad-viewer-status" role="status" aria-live="polite">
+                Loading the 2.4 MB GLB model automatically.
+            </p>
+        </div>
+        <div class="cad-interactive-stage">
+            <canvas class="cad-interactive-canvas" aria-label="Interactive 3D model of a Lamborghini Aventador" hidden></canvas>
+            <div class="cad-interactive-placeholder">
+                <span aria-hidden="true">3D</span>
+                <strong>Interactive model preview</strong>
+                <p>The model will appear here when loading completes.</p>
+            </div>
+            <p class="cad-interactive-hint">Drag to rotate · pinch to zoom · scroll to zoom on desktop</p>
+        </div>
+    </section>
+
+    <section class="cad-interactive" id="automouse-drone-viewer" data-model-src="cad/Automouse_Drone.glb" data-model-size="4.8 MB" data-light-scale="0.82" aria-labelledby="drone-viewer-title">
+        <div class="cad-interactive-copy">
+            <p class="eyebrow">INTERACTIVE CAD / AERIAL SYSTEMS</p>
+            <h2 id="drone-viewer-title">Autonomouse Drone</h2>
+            <p>
+                Explore the original drone GLB with its exported materials.
+                Drag to rotate; pinch to zoom on touchscreens or scroll to zoom.
+            </p>
+            <div class="cad-viewer-actions">
+                <button class="button cad-load-button" type="button">Load 3D model</button>
+            </div>
+            <p class="cad-viewer-status" role="status" aria-live="polite">
+                Loading the 4.8 MB GLB model automatically.
+            </p>
+        </div>
+        <div class="cad-interactive-stage">
+            <canvas class="cad-interactive-canvas" aria-label="Interactive 3D model of an Automouse drone" hidden></canvas>
+            <div class="cad-interactive-placeholder">
+                <span aria-hidden="true">3D</span>
+                <strong>Interactive drone preview</strong>
+                <p>The model will appear here when loading completes.</p>
+            </div>
+            <p class="cad-interactive-hint">Drag to rotate · pinch to zoom · scroll to zoom on desktop</p>
+        </div>
+    </section>
+
+    <section class="cad-interactive" id="kart-viewer" data-model-src="cad/kart.GLB" data-model-size="6.3 MB" data-rotation-axis="vertical" aria-labelledby="kart-viewer-title">
+        <div class="cad-interactive-copy">
+            <p class="eyebrow">INTERACTIVE CAD / MOTORSPORTS</p>
+            <h2 id="kart-viewer-title">Team Inferno Go-Kart</h2>
+            <p>
+                Drag left or right to turn the kart around its center.
+                Pinch to zoom on touchscreens or scroll to zoom.
+            </p>
+            <div class="cad-viewer-actions">
+                <button class="button cad-load-button" type="button">Load 3D model</button>
+            </div>
+            <p class="cad-viewer-status" role="status" aria-live="polite">
+                Loading the 6.3 MB GLB model automatically.
+            </p>
+        </div>
+        <div class="cad-interactive-stage">
+            <canvas class="cad-interactive-canvas" aria-label="Interactive 3D model of the Team Inferno Go-Kart" hidden></canvas>
+            <div class="cad-interactive-placeholder">
+                <span aria-hidden="true">3D</span>
+                <strong>Interactive go-kart preview</strong>
+                <p>The model will appear here when loading completes.</p>
+            </div>
+            <p class="cad-interactive-hint">Drag left/right to rotate · pinch to zoom · scroll to zoom on desktop</p>
+        </div>
+    </section>
+
+    <section class="cad-gallery" aria-label="CAD model gallery">
+        <div class="cad-gallery-heading">
+            <div>
+                <p class="eyebrow">THE MODEL LIBRARY</p>
+                <h2>Explore the collection</h2>
+            </div>
+            <p class="cad-result-count" aria-live="polite">15 models</p>
+        </div>
+
+        <div class="cad-gallery-tools">
+            <div class="cad-filters" role="group" aria-label="Filter CAD models">
+                <button class="cad-filter is-active" type="button" data-filter="all" aria-pressed="true">All models</button>
+                <button class="cad-filter" type="button" data-filter="vehicles" aria-pressed="false">Vehicles</button>
+                <button class="cad-filter" type="button" data-filter="rovers" aria-pressed="false">Rovers</button>
+                <button class="cad-filter" type="button" data-filter="robotics" aria-pressed="false">Robotics</button>
+                <button class="cad-filter" type="button" data-filter="drones" aria-pressed="false">Drones</button>
+                <button class="cad-filter" type="button" data-filter="concepts" aria-pressed="false">Concepts</button>
+            </div>
+            <label class="cad-search">
+                <span class="visually-hidden">Search CAD models</span>
+                <span aria-hidden="true">⌕</span>
+                <input type="search" placeholder="Search models" autocomplete="off">
+            </label>
+        </div>
+
+        <div class="cad-model-grid">
+            <button class="cad-model-card cad-model-featured" type="button" data-title="GEFIER R1" data-category="vehicles" data-description="A compact off-road vehicle concept, modelled as a complete mechanical platform." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/GEFIER%20R1.JPG" alt="Black off-road vehicle CAD assembly" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">VEHICLE DESIGN</span><strong>MINI ROVER</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Team Inferno Gokart" data-category="vehicles" data-description="The gokart CAD work developed for Team Inferno, including mechanical design and FEA-based optimisation." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/gokart%204.png" alt="Red Team Inferno gokart CAD model" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">MOTORSPORTS</span><strong>GO-KART</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Mechanical Assembly Study" data-category="concepts" data-description="A mechanical component assembly study focused on form, mounting and packaging." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/img4%20%282%29.jpg" alt="CAD render of a cylindrical mechanical assembly" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">MECHANICAL DESIGN</span><strong>AMBER</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Vehicle Form Study" data-category="vehicles" data-description="A streamlined vehicle-body concept exploring exterior proportions and surface form." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/img4%20%284%29.jpg" alt="Red streamlined vehicle body CAD concept" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">VEHICLE SURFACE MODELING</span><strong>LEMBORGHINI</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Drone Frame" data-category="drones" data-description="A lightweight multirotor layout developed for mechanical design and structural analysis." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/img4%20%285%29.jpg" alt="Multirotor drone CAD frame" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">AERIAL SYSTEMS</span><strong>DRONE</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Mobile Platform Study" data-category="rovers" data-description="A compact mobile-machine concept showing its chassis and major mechanical components." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/img4%20%286%29.jpg" alt="CAD model of a compact red mobile platform" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">MOBILE ROBOTICS</span><strong>MULTI TERRAIN ROBOT</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Four-Wheel Rover" data-category="rovers" data-description="A four-wheel rover platform concept with a modular chassis and independent wheel assemblies." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/img4%20%287%29.jpg" alt="Green four-wheel rover CAD model" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">ROVER SYSTEMS</span><strong>AGRICULTURE ROBOT </strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Compact Rover Concept" data-category="rovers" data-description="A compact rover assembly designed around a small mobile chassis and sensor payload." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/img4%20%288%29.jpg" alt="Small blue and yellow rover CAD model" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">ROVER SYSTEMS</span><strong>MARS ROVER PROTOTYPE V1</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Rover Chassis Study" data-category="rovers" data-description="A wheeled rover chassis study showing the frame, wheels and mechanical layout." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/img4%20%289%29.jpg" alt="Grey rover chassis CAD assembly" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">ROVER SYSTEMS</span><strong>MINI ROVER V1</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Tracked Rover" data-category="rovers" data-description="A tracked mobile platform concept for movement over uneven terrain." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/img4%20%2810%29.jpg" alt="Tracked rover CAD model with dark tracks" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">ROVER SYSTEMS</span><strong>ALTERAIN ROBOT</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Robotic Arm Concept" data-category="robotics" data-description="An articulated manipulator concept with a compact multi-joint arm." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/img4%20%2811%29.jpg" alt="Orange articulated robotic arm CAD concept" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">ROBOTICS</span><strong>ROBOTIC HAND CONCEPT</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Solar Panel Assembly" data-category="concepts" data-description="A solar-panel assembly concept presented as a standalone mechanical model." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/img4%20%2812%29.jpg" alt="Tilted solar panel CAD assembly" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">ENERGY SYSTEMS</span><strong>AUTOMATIC SOLAR PANEL</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="Agriculture Rover" data-category="rovers" data-description="A modular autonomous-agriculture rover platform modelled for balance, serviceability and field mobility." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/img4%20%2814%29.jpg" alt="Red agriculture rover CAD platform" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">ROVER SYSTEMS</span><strong>AGRICULTURE TRACTER</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="5-DOF Robotic Arm" data-category="robotics" data-description="A five-degree-of-freedom robotic arm developed for rover mission tasks." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/Robotic_arm.JPG" alt="CAD assembly of a five-degree-of-freedom robotic arm" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">ROBOTICS</span><strong>5-DOF MANIPULATOR </strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+            <button class="cad-model-card" type="button" data-title="RV26 Rover" data-category="rovers" data-description="A compact rover platform model with a modular chassis and mission-ready mechanical layout." aria-haspopup="dialog">
+                <span class="cad-model-image"><img src="images/cad-models/RV26.JPG" alt="CAD model of the RV26 rover" loading="lazy" decoding="async"></span>
+                <span class="cad-model-info"><span class="cad-model-category">ROVER SYSTEMS</span><strong>MARS ROVER V2</strong><span class="cad-model-open">Open model ↗</span></span>
+            </button>
+        </div>
+        <p class="cad-empty-state" hidden>No models match your search. Try another keyword or category.</p>
+    </section>
+
+    <section class="cad-motion" aria-labelledby="cad-motion-title">
+        <div>
+            <p class="eyebrow">BEYOND THE RENDERS</p>
+            <h2 id="cad-motion-title">Design, in motion.</h2>
+            <p>The source folder also includes an Aerothon project film. Download it to watch in your preferred player.</p>
+            <a class="cad-motion-download" href="images/cad-models/aerothon.mp4" download>
+                <span class="cad-download-icon" aria-hidden="true">↓</span>
+                <span><strong>Download project film</strong><small>MP4 video</small></span>
+            </a>
+        </div>
+        <div class="cad-motion-art" aria-hidden="true">
+            <span class="cad-motion-orbit cad-motion-orbit-one"></span>
+            <span class="cad-motion-orbit cad-motion-orbit-two"></span>
+            <span class="cad-motion-play" aria-hidden="true">▶</span>
+            <span class="cad-motion-caption">AEROTHON <span>/</span> PROJECT FILM</span>
+        </div>
+    </section>
+
+    <dialog class="cad-lightbox" aria-labelledby="cad-viewer-title">
+        <div class="cad-viewer-header">
+            <p class="eyebrow">MODEL VIEWER <span class="cad-viewer-count"></span></p>
+            <button class="cad-viewer-close" type="button" aria-label="Close model viewer">×</button>
+        </div>
+        <div class="cad-viewer-stage">
+            <button class="cad-viewer-step" type="button" data-cad-step="-1" aria-label="Previous model">←</button>
+            <img class="cad-viewer-image" src="" alt="">
+            <button class="cad-viewer-step" type="button" data-cad-step="1" aria-label="Next model">→</button>
+        </div>
+        <div class="cad-viewer-caption">
+            <h2 id="cad-viewer-title"></h2>
+            <p class="cad-viewer-description"></p>
+        </div>
+    </dialog>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Muhammed Safwan K P. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+<script type="module" src="cad-viewer.js?v=kart-centered-yaw"></script>
+</body>
+</html>

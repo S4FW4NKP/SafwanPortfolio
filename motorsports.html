@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motorsports | Safwan K P</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        try {
+            if (localStorage.getItem("portfolio-theme") === "dark") {
+                document.documentElement.classList.add("dark-theme");
+            }
+        } catch (error) {}
+    </script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">SAFWAN K P<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="timeline.html">Timeline</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">☾ Dark</button>
+    </nav>
+</header>
+
+<main class="page-container">
+    <section class="page-heading">
+        <p class="eyebrow">PROJECT CATEGORY / 01</p>
+        <h1>Motorsports</h1>
+        <p>Engineering ideas for performance, strength and reliability.</p>
+    </section>
+
+    <section class="project-intro">
+        <h2>Vehicle Design & Development</h2>
+        <p>
+            My motorsports experience includes gokart chassis design,
+            3D modelling, structural analysis, design documentation
+            and vehicle testing.
+        </p>
+    </section>
+
+    <section class="gokart-album" aria-labelledby="gokart-album-title">
+        <div class="gokart-album-heading">
+            <div>
+                <p class="eyebrow">PROJECT ALBUM</p>
+                <h2 id="gokart-album-title">Gokart Gallery</h2>
+            </div>
+            <p class="gokart-counter" aria-live="polite"></p>
+        </div>
+
+        <p class="gokart-instruction">Click the right side to move forward or the left side to go backward.</p>
+
+        <div class="gokart-stack">
+            <button class="gokart-card" type="button" data-caption="Team Inferno gokart — CAD model" aria-label="Move to next motorsports photo">
+                <img src="images/pjct/IMG_7963.PNG" alt="Team Inferno gokart CAD model">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Team Inferno gokart — fabricated vehicle" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/gokart_v1.JPG" alt="Fabricated Team Inferno gokart">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Gokart development" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/gokart_v2.jpg" alt="Gokart development">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Gokart design drawing" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/design.jpg" alt="Gokart design drawing">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Inferno gokart" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/inferno.png" alt="Inferno gokart">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Inferno gokart prototype" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/inferno1.jpg" alt="Inferno gokart prototype">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Inferno gokart build" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/inferno2.JPG" alt="Inferno gokart build">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Gokart engineering view" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/inf2.jpg" alt="Gokart engineering view">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Gokart at competition" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/DSC02237.JPG" alt="Gokart at competition">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Gokart team" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/team2.JPG" alt="Gokart team">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Driver and gokart" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/kart_me.JPG" alt="Driver and gokart">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Competition medal" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/medal.JPG" alt="Competition medal">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Competition trophy" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/trophy.JPG" alt="Competition trophy">
+            </button>
+            <button class="gokart-card" type="button" data-caption="Gokart victory" aria-label="Move to next motorsports photo">
+                <img src="images/motorsports/gokart/trofy_me.jpg" alt="Gokart victory">
+            </button>
+        </div>
+    </section>
+
+    <section class="project-intro">
+        <h2>Competition Experience</h2>
+        <ul class="detail-list">
+            <li>ISNEE National Gokart Design Challenge 2024 — National Rank 4.</li>
+            <li>National Gokart Design & Manufacturing Challenge 2024 — Overall Second Prize.</li>
+            <li>Experience in chassis design, CAD modelling, FEA and vehicle testing.</li>
+        </ul>
+    </section>
+
+    <a href="projects.html" class="text-link">← Back to projects</a>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Muhammed Safwan K P. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
