@@ -1,11 +1,187 @@
 
 document.addEventListener("DOMContentLoaded", function () {
+    initializePortfolioPage(document);
+    initializeContinuousPages();
+});
+
+function initializeContinuousPages() {
+    const main = document.querySelector("main");
+    if (!main) return;
+
+    const pageFiles = [
+        "index.html",
+        "resume.html",
+        "timeline.html",
+        "projects.html",
+        "cad-models.html",
+        "about.html",
+        "contact.html"
+    ];
+    const currentFile = window.location.pathname.split("/").pop() || "index.html";
+    const currentIndex = pageFiles.indexOf(currentFile);
+    if (currentIndex === -1) return;
+
+    const pageOrder = pageFiles.slice(currentIndex).concat(pageFiles.slice(0, currentIndex));
+    const loadedPages = new Map([[currentFile, main]]);
+    let nextPageIndex = 1;
+    let loading = null;
+
+    main.classList.add("scroll-page");
+    main.dataset.scrollPage = currentFile;
+
+    const navigationLinks = Array.from(document.querySelectorAll(".nav-links a"));
+    function updateActiveNavigation(page) {
+        const activeFile = page.dataset.scrollPage;
+
+        navigationLinks.forEach(function (link) {
+            const isActive = new URL(link.href).pathname.split("/").pop() === activeFile;
+            link.classList.toggle("active", isActive);
+            if (isActive) {
+                link.setAttribute("aria-current", "page");
+            } else {
+                link.removeAttribute("aria-current");
+            }
+        });
+    }
+
+    updateActiveNavigation(main);
+
+    const navigationObserver = "IntersectionObserver" in window
+        ? new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) updateActiveNavigation(entry.target);
+            });
+        }, { rootMargin: "-40% 0px -40% 0px" })
+        : null;
+
+    if (navigationObserver) navigationObserver.observe(main);
+
+    const sentinel = document.createElement("div");
+    sentinel.className = "scroll-page-sentinel";
+    sentinel.setAttribute("aria-hidden", "true");
+    main.parentNode.insertBefore(sentinel, document.querySelector(".footer"));
+
+    const loadStatus = document.createElement("p");
+    loadStatus.className = "scroll-page-load-status";
+    loadStatus.setAttribute("role", "status");
+    loadStatus.setAttribute("aria-live", "polite");
+    loadStatus.hidden = true;
+    sentinel.parentNode.insertBefore(loadStatus, document.querySelector(".footer"));
+
+    function reportLoadError(error) {
+        console.error("Could not load the next portfolio page.", error);
+        loadStatus.textContent = "The next page could not be loaded. Use a page link to try again.";
+        loadStatus.hidden = false;
+    }
+
+    async function loadNextPage() {
+        if (loading) return loading;
+        if (nextPageIndex >= pageOrder.length) return;
+
+        const filename = pageOrder[nextPageIndex];
+        loading = (async function () {
+            try {
+                const response = await fetch(filename, { credentials: "same-origin" });
+                if (!response.ok) {
+                    throw new Error("Request for " + filename + " failed with status " + response.status + ".");
+                }
+
+                const pageDocument = new DOMParser().parseFromString(
+                    await response.text(),
+                    "text/html"
+                );
+                const sourceMain = pageDocument.querySelector("main");
+                if (!sourceMain) {
+                    throw new Error(filename + " does not contain a main element.");
+                }
+
+                const page = document.createElement("section");
+                page.className = "scroll-page";
+                page.dataset.scrollPage = filename;
+
+                const content = document.createElement("div");
+                content.className = sourceMain.className;
+                while (sourceMain.firstChild) {
+                    content.appendChild(sourceMain.firstChild);
+                }
+                page.appendChild(content);
+                sentinel.parentNode.insertBefore(page, sentinel);
+                if (navigationObserver) navigationObserver.observe(page);
+                loadedPages.set(filename, page);
+                nextPageIndex += 1;
+                loadStatus.hidden = true;
+
+                initializePortfolioPage(page);
+
+                pageDocument.querySelectorAll('script[type="module"][src]').forEach(function (sourceScript) {
+                    const moduleScript = document.createElement("script");
+                    moduleScript.type = "module";
+                    moduleScript.src = new URL(sourceScript.getAttribute("src"), response.url || window.location.href).href;
+                    document.body.appendChild(moduleScript);
+                });
+            } finally {
+                loading = null;
+            }
+        })();
+        return loading;
+    }
+
+    async function loadThrough(filename) {
+        while (!loadedPages.has(filename) && nextPageIndex < pageOrder.length) {
+            await loadNextPage();
+        }
+        return loadedPages.get(filename);
+    }
+
+    function scrollToPage(page, hash) {
+        const target = hash ? page.querySelector(hash) : page;
+        if (!target) {
+            throw new Error("The requested section " + hash + " was not found.");
+        }
+        target.scrollIntoView({
+            behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+            block: "start"
+        });
+    }
+
+    document.addEventListener("click", function (event) {
+        const link = event.target.closest("a[href]");
+        if (!link || link.target || link.hasAttribute("download")) return;
+
+        const url = new URL(link.href, window.location.href);
+        if (url.origin !== window.location.origin) return;
+        const filename = url.pathname.split("/").pop();
+        if (!pageFiles.includes(filename)) return;
+
+        event.preventDefault();
+        loadThrough(filename).then(function (page) {
+            if (page) scrollToPage(page, url.hash);
+        }).catch(reportLoadError);
+    });
+
+    if ("IntersectionObserver" in window) {
+        const pageObserver = new IntersectionObserver(function (entries) {
+            if (entries.some(function (entry) { return entry.isIntersecting; })) {
+                loadNextPage().catch(reportLoadError);
+            }
+        }, { rootMargin: "400px 0px" });
+        pageObserver.observe(sentinel);
+    } else {
+        window.addEventListener("scroll", function () {
+            if (sentinel.getBoundingClientRect().top < window.innerHeight + 400) {
+                loadNextPage().catch(reportLoadError);
+            }
+        }, { passive: true });
+    }
+}
+
+function initializePortfolioPage(root) {
 
     // ====================================
     // MINIMAL CUSTOM POINTER
     // ====================================
 
-    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    if (root === document && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
         const cursorHalo = document.createElement("div");
         const cursorDot = document.createElement("div");
         cursorHalo.className = "cursor-halo";
@@ -75,7 +251,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // DARK / LIGHT THEME
     // ====================================
 
-    const themeButton = document.querySelector(".theme-toggle");
+    const themeButton = root.querySelector(".theme-toggle");
 
     function updateThemeButton() {
         if (!themeButton) return;
@@ -109,8 +285,8 @@ document.addEventListener("DOMContentLoaded", function () {
     // MOBILE NAVIGATION
     // ====================================
 
-    const menuButton = document.querySelector(".menu-toggle");
-    const navLinks = document.querySelector(".nav-links");
+    const menuButton = root.querySelector(".menu-toggle");
+    const navLinks = root.querySelector(".nav-links");
 
     if (menuButton && navLinks) {
 
@@ -142,7 +318,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // GOKART PHOTO ALBUM
     // ====================================
 
-    document.querySelectorAll(".gokart-stack").forEach(function (stack) {
+    root.querySelectorAll(".gokart-stack").forEach(function (stack) {
         const cardSelector = stack.classList.contains("robotics-stack")
             ? ".robotics-card"
             : ".gokart-card";
@@ -214,7 +390,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // CAD MODEL GALLERY
     // ====================================
 
-    const cadGallery = document.querySelector(".cad-gallery");
+    const cadGallery = root.querySelector(".cad-gallery");
 
     if (cadGallery) {
         const modelCards = Array.from(cadGallery.querySelectorAll(".cad-model-card"));
@@ -222,7 +398,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const searchInput = cadGallery.querySelector(".cad-search input");
         const resultCount = cadGallery.querySelector(".cad-result-count");
         const emptyState = cadGallery.querySelector(".cad-empty-state");
-        const viewer = document.querySelector(".cad-lightbox");
+        const viewer = root.querySelector(".cad-lightbox");
         const viewerImage = viewer.querySelector(".cad-viewer-image");
         const viewerTitle = viewer.querySelector("#cad-viewer-title");
         const viewerDescription = viewer.querySelector(".cad-viewer-description");
@@ -269,6 +445,21 @@ document.addEventListener("DOMContentLoaded", function () {
 
         modelCards.forEach(function (card) {
             card.addEventListener("click", function () {
+                if (card.dataset.viewerTarget) {
+                    const targetViewer = root.querySelector("#" + card.dataset.viewerTarget);
+                    if (!targetViewer) {
+                        console.error("Could not find CAD viewer:", card.dataset.viewerTarget);
+                        return;
+                    }
+
+                    targetViewer.scrollIntoView({
+                        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+                        block: "start"
+                    });
+                    targetViewer.querySelector(".cad-load-button").focus({ preventScroll: true });
+                    return;
+                }
+
                 const models = visibleModels();
                 activeModelIndex = models.indexOf(card);
                 showModel(activeModelIndex);
@@ -322,7 +513,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // CAREER TIMELINE
     // ====================================
 
-    const timeline = document.querySelector(".timeline-page");
+    const timeline = root.querySelector(".timeline-page");
 
     if (timeline) {
         const filters = Array.from(timeline.querySelectorAll(".timeline-filter"));
@@ -494,4 +685,4 @@ document.addEventListener("DOMContentLoaded", function () {
         updateProgress();
     }
 
-});
+}

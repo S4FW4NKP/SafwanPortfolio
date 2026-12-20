@@ -1178,6 +1178,15 @@ button {
     transition: transform 0.35s ease;
 }
 
+.cad-model-placeholder-label {
+    color: var(--accent);
+    font-size: clamp(24px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    line-height: 1.15;
+    text-align: center;
+}
+
 .cad-model-card:hover .cad-model-image img {
     transform: scale(1.035);
 }
@@ -1314,131 +1323,6 @@ button {
 .cad-viewer-description {
     color: var(--muted);
     font-size: 14px;
-}
-
-.cad-motion {
-    display: grid;
-    grid-template-columns: 0.7fr 1.3fr;
-    align-items: center;
-    gap: 35px;
-    margin: 70px 0 25px;
-    padding: clamp(24px, 4vw, 42px);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    background: linear-gradient(135deg, var(--surface-secondary), var(--surface));
-}
-
-.cad-motion h2 {
-    margin: 8px 0;
-    font-size: clamp(25px, 3vw, 34px);
-}
-
-.cad-motion > div > p:last-child {
-    color: var(--muted);
-    font-size: 13px;
-}
-
-.cad-motion-download {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    margin-top: 21px;
-    color: var(--text);
-}
-
-.cad-download-icon {
-    display: grid;
-    width: 42px;
-    height: 42px;
-    place-items: center;
-    border: 1px solid var(--accent-light);
-    border-radius: 50%;
-    background: var(--surface);
-    color: var(--accent);
-    font-size: 20px;
-    transition: color 0.2s ease, background 0.2s ease, transform 0.2s ease;
-}
-
-.cad-motion-download:hover .cad-download-icon {
-    transform: translateY(2px);
-    background: var(--accent);
-    color: #ffffff;
-}
-
-.cad-motion-download strong,
-.cad-motion-download small {
-    display: block;
-}
-
-.cad-motion-download strong {
-    font-size: 13px;
-}
-
-.cad-motion-download small {
-    color: var(--muted);
-    font-size: 10px;
-}
-
-.cad-motion-art {
-    position: relative;
-    display: grid;
-    min-height: 240px;
-    overflow: hidden;
-    place-items: center;
-    border: 1px solid rgba(137, 189, 215, 0.38);
-    border-radius: 14px;
-    background:
-        radial-gradient(circle at 50% 50%, var(--glow-cyan), transparent 38%),
-        linear-gradient(rgba(137, 189, 215, 0.09) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(137, 189, 215, 0.09) 1px, transparent 1px),
-        var(--surface);
-    background-size: auto, 24px 24px, 24px 24px, auto;
-}
-
-.cad-motion-orbit {
-    position: absolute;
-    width: 175px;
-    height: 175px;
-    border: 1px solid rgba(40, 124, 167, 0.35);
-    border-radius: 50%;
-}
-
-.cad-motion-orbit-one {
-    transform: scaleX(0.55) rotate(45deg);
-}
-
-.cad-motion-orbit-two {
-    transform: scaleX(0.55) rotate(-45deg);
-    border-color: rgba(125, 115, 216, 0.4);
-}
-
-.cad-motion-play {
-    z-index: 1;
-    display: grid;
-    width: 68px;
-    height: 68px;
-    padding-left: 4px;
-    place-items: center;
-    border: 1px solid var(--accent-light);
-    border-radius: 50%;
-    background: var(--surface);
-    color: var(--accent);
-    font-size: 19px;
-    box-shadow: 0 0 34px var(--glow-cyan);
-}
-
-.cad-motion-caption {
-    position: absolute;
-    right: 16px;
-    bottom: 14px;
-    color: var(--muted);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1.4px;
-}
-
-.cad-motion-caption span {
-    color: var(--accent);
 }
 
 /* ========================================
@@ -2309,11 +2193,6 @@ button {
         width: 100%;
     }
 
-    .cad-motion {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
     .timeline-hero {
         grid-template-columns: minmax(0, 1fr) 150px;
         min-height: 270px;
@@ -2368,11 +2247,6 @@ button {
 
     .cad-model-grid {
         grid-template-columns: 1fr;
-    }
-
-    .cad-motion {
-        gap: 15px;
-        padding: 20px;
     }
 
     .cad-feature {
@@ -2567,4 +2441,33 @@ button {
     body.custom-cursor-enabled button {
         cursor: none;
     }
+}
+
+.scroll-page {
+    position: relative;
+    scroll-margin-top: 90px;
+}
+
+.scroll-page + .scroll-page {
+    border-top: 1px solid var(--border);
+    background: linear-gradient(
+        180deg,
+        color-mix(in srgb, var(--background-accent) 42%, transparent),
+        transparent 180px
+    );
+}
+
+.scroll-page .cad-interactive {
+    scroll-margin-top: 90px;
+}
+
+.scroll-page-sentinel {
+    height: 1px;
+}
+
+.scroll-page-load-status {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 18px 30px;
+    color: var(--muted);
 }

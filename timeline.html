@@ -6,6 +6,13 @@
     <meta name="description" content="A dated timeline of Muhammed Safwan K P's education, engineering projects, experience and achievements.">
     <title>Timeline | Safwan K P</title>
     <link rel="stylesheet" href="style.css?v=metallic-gears-v2">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+            }
+        }
+    </script>
     <script>
         try {
             if (localStorage.getItem("portfolio-theme") === "dark") {
@@ -23,8 +30,9 @@
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="resume.html">Resume</a></li>
-            <li><a href="projects.html">Projects</a></li>
             <li><a href="timeline.html" class="active">Timeline</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="cad-models.html">CAD Models</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -102,7 +110,7 @@
                         <span class="timeline-card-label">DESIGN & BUILD · TEAM INFERNO</span>
                         <h3>Gokart design specialist</h3>
                         <p>Led the gokart mechanical-design sub-team, built the full CAD model and used FEA-based optimisation to support fabrication.</p>
-                        <a class="timeline-card-link" href="motorsports.html">See the gokart project →</a>
+                        <a class="timeline-card-link" href="projects.html#motorsports-project">See the gokart project →</a>
                     </article>
                 </li>
             </ol>
@@ -133,7 +141,7 @@
                         <span class="timeline-card-label">ROBOTIC ARM LEAD · TEAM SRISHTI</span>
                         <h3>Designing for rover missions</h3>
                         <p>Led robotic-arm design for European Rover Challenge missions, developed high-torque cycloidal gearboxes and prepared assemblies for URDF.</p>
-                        <a class="timeline-card-link" href="robotics.html">Explore robotics →</a>
+                        <a class="timeline-card-link" href="projects.html#robotics-project">Explore robotics →</a>
                     </article>
                 </li>
                 <li class="timeline-entry" data-category="project">
@@ -142,7 +150,7 @@
                         <span class="timeline-card-label">SPACE ROVER PROTOTYPE</span>
                         <h3>From rover CAD to real hardware</h3>
                         <p>Designed chassis, suspension and wheel modules, then manufactured and integrated the rover for testing.</p>
-                        <a class="timeline-card-link" href="robotics.html">View rover work →</a>
+                        <a class="timeline-card-link" href="projects.html#robotics-project">View rover work →</a>
                     </article>
                 </li>
             </ol>
@@ -228,7 +236,7 @@
                         <span class="timeline-card-label">INTERNATIONAL ROVER CHALLENGE</span>
                         <h3>22nd place</h3>
                         <p>A milestone for the team in an international rover competition.</p>
-                        <a class="timeline-card-link" href="robotics.html">Explore robotics →</a>
+                        <a class="timeline-card-link" href="projects.html#robotics-project">Explore robotics →</a>
                     </article>
                 </li>
             </ol>

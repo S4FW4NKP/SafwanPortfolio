@@ -233,5 +233,4 @@ document.querySelectorAll(".cad-interactive").forEach(function (viewer) {
     }
 
     loadButton.addEventListener("click", loadModel);
-    loadModel();
 });

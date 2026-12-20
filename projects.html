@@ -6,6 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Safwan K P</title>
     <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+            }
+        }
+    </script>
     <script>
         try {
             if (localStorage.getItem("portfolio-theme") === "dark") {
@@ -23,8 +30,9 @@
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="resume.html">Resume</a></li>
-            <li><a href="projects.html" class="active">Projects</a></li>
             <li><a href="timeline.html">Timeline</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="cad-models.html">CAD Models</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -35,13 +43,13 @@
 <main class="page-container">
     <section class="page-heading">
         <p class="eyebrow">MY WORK</p>
-        <h1>Projects & Engineering</h1>
-        <p>Explore my work in motorsports, robotics and mechanical design.</p>
+        <h1>Projects</h1>
+        <p>Explore motorsports and robotics projects, from CAD design through fabrication, integration and testing.</p>
         <a class="text-link" href="timeline.html">Explore my career timeline →</a>
     </section>
 
-    <section class="album-grid">
-        <a href="motorsports.html" class="album-card">
+    <section class="album-grid" aria-label="Project categories">
+        <a href="#motorsports-project" class="album-card">
             <img src="images/motorsports/gokart/gokart_v1.JPG" alt="Motorsports project">
             <div class="album-content">
                 <p class="eyebrow">01 / VEHICLE ENGINEERING</p>
@@ -55,11 +63,11 @@
                     <span>ANSYS</span>
                     <span>Vehicle Design</span>
                 </div>
-                <span class="text-link">Explore projects →</span>
+                <span class="text-link">View gokart project ↓</span>
             </div>
         </a>
 
-        <a href="robotics.html" class="album-card">
+        <a href="#robotics-project" class="album-card">
             <img src="images/cad-models/RV26.JPG" alt="CAD model of the RV26 rover">
             <div class="album-content">
                 <p class="eyebrow">02 / ROBOTIC SYSTEMS</p>
@@ -73,79 +81,110 @@
                     <span>CAD</span>
                     <span>Prototyping</span>
                 </div>
-                <span class="text-link">Explore projects →</span>
+                <span class="text-link">View robotics project ↓</span>
             </div>
         </a>
 
         <a href="cad-models.html" class="album-card cad-album-link">
             <img src="images/cad-models/gokart%204.png" alt="Red Team Inferno gokart CAD model">
             <div class="album-content">
-                <p class="eyebrow">03 / DIGITAL DESIGN STUDIO</p>
+                <p class="eyebrow">SEPARATE MODEL GALLERY</p>
                 <h2>CAD Models</h2>
                 <p>
-                    A visual library of vehicle concepts, rover platforms,
-                    robotics and mechanical designs.
+                    Browse the dedicated 3D model gallery, including interactive
+                    viewers for selected GLB designs.
                 </p>
                 <div class="tags">
-                    <span>15 Models</span>
+                    <span>16 Models</span>
                     <span>SolidWorks</span>
-                    <span>Fusion 360</span>
                 </div>
-                <span class="text-link">Open the model gallery →</span>
+                <span class="text-link">Open CAD Models →</span>
             </div>
         </a>
+    </section>
 
-        <a href="cad-models.html#lamborghini-viewer" class="album-card">
-            <img src="images/cad-models/img4%20%284%29.jpg" alt="Lamborghini Aventador CAD model">
-            <div class="album-content">
-                <p class="eyebrow">04 / AUTOMOTIVE CAD</p>
-                <h2>Lamborghini Aventador</h2>
-                <p>
-                    Explore the color-preserved GLB in an interactive 3D viewer
-                    that rotates when you click/touch and drag.
-                </p>
-                <div class="tags">
-                    <span>GLB · 2.4 MB</span>
-                    <span>3D Model</span>
-                    <span>Interactive</span>
-                </div>
-                <span class="text-link">Open the 3D model →</span>
-            </div>
-        </a>
+    <section class="project-intro" id="motorsports-project" aria-labelledby="motorsports-title">
+        <p class="eyebrow">01 / VEHICLE ENGINEERING</p>
+        <h2 id="motorsports-title">Motorsports — Team Inferno Go-Kart</h2>
+        <p>Gokart chassis design, CAD modelling, structural analysis, design documentation and vehicle testing.</p>
+        <div class="tags">
+            <span>SolidWorks</span>
+            <span>ANSYS</span>
+            <span>Vehicle Design</span>
+        </div>
+    </section>
 
-        <a href="cad-models.html#automouse-drone-viewer" class="album-card">
-            <img src="images/cad-models/img4%20%285%29.jpg" alt="Automouse drone CAD model">
-            <div class="album-content">
-                <p class="eyebrow">05 / AERIAL SYSTEMS</p>
-                <h2>Automouse Drone</h2>
-                <p>
-                    Explore the color-preserving drone GLB in the interactive 3D viewer.
-                </p>
-                <div class="tags">
-                    <span>GLB · 4.8 MB</span>
-                    <span>3D Model</span>
-                    <span>Interactive</span>
-                </div>
-                <span class="text-link">Open the 3D model →</span>
+    <section class="gokart-album" aria-labelledby="gokart-album-title">
+        <div class="gokart-album-heading">
+            <div>
+                <p class="eyebrow">PROJECT ALBUM</p>
+                <h2 id="gokart-album-title">Gokart Gallery</h2>
             </div>
-        </a>
+            <p class="gokart-counter" aria-live="polite"></p>
+        </div>
+        <p class="gokart-instruction">Click the right side to move forward or the left side to go backward.</p>
+        <div class="gokart-stack">
+            <button class="gokart-card" type="button" data-caption="Team Inferno gokart — CAD model" aria-label="Move to next motorsports photo"><img src="images/pjct/IMG_7963.PNG" alt="Team Inferno gokart CAD model"></button>
+            <button class="gokart-card" type="button" data-caption="Team Inferno gokart — fabricated vehicle" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/gokart_v1.JPG" alt="Fabricated Team Inferno gokart"></button>
+            <button class="gokart-card" type="button" data-caption="Gokart development" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/gokart_v2.jpg" alt="Gokart development"></button>
+            <button class="gokart-card" type="button" data-caption="Gokart design drawing" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/design.jpg" alt="Gokart design drawing"></button>
+            <button class="gokart-card" type="button" data-caption="Inferno gokart" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/inferno.png" alt="Inferno gokart"></button>
+            <button class="gokart-card" type="button" data-caption="Inferno gokart prototype" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/inferno1.jpg" alt="Inferno gokart prototype"></button>
+            <button class="gokart-card" type="button" data-caption="Inferno gokart build" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/inferno2.JPG" alt="Inferno gokart build"></button>
+            <button class="gokart-card" type="button" data-caption="Gokart engineering view" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/inf2.jpg" alt="Gokart engineering view"></button>
+            <button class="gokart-card" type="button" data-caption="Gokart at competition" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/DSC02237.JPG" alt="Gokart at competition"></button>
+            <button class="gokart-card" type="button" data-caption="Gokart team" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/team2.JPG" alt="Gokart team"></button>
+            <button class="gokart-card" type="button" data-caption="Driver and gokart" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/kart_me.JPG" alt="Driver and gokart"></button>
+            <button class="gokart-card" type="button" data-caption="Competition medal" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/medal.JPG" alt="Competition medal"></button>
+            <button class="gokart-card" type="button" data-caption="Competition trophy" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/trophy.JPG" alt="Competition trophy"></button>
+            <button class="gokart-card" type="button" data-caption="Gokart victory" aria-label="Move to next motorsports photo"><img src="images/motorsports/gokart/trofy_me.jpg" alt="Gokart victory"></button>
+        </div>
+    </section>
 
-        <a href="cad-models.html#kart-viewer" class="album-card">
-            <img src="images/cad-models/gokart%204.png" alt="Team Inferno Go-Kart CAD model">
-            <div class="album-content">
-                <p class="eyebrow">06 / MOTORSPORTS</p>
-                <h2>Team Inferno Go-Kart</h2>
-                <p>
-                    Explore the kart GLB in the interactive 3D viewer with its original materials.
-                </p>
-                <div class="tags">
-                    <span>GLB · 6.3 MB</span>
-                    <span>3D Model</span>
-                    <span>Interactive</span>
-                </div>
-                <span class="text-link">Open the 3D model →</span>
+    <section class="project-intro" id="robotics-project" aria-labelledby="robotics-title">
+        <p class="eyebrow">02 / ROBOTIC SYSTEMS</p>
+        <h2 id="robotics-title">Robotics — Team Srishti</h2>
+        <p>Mobile rover development, robotic arm design, mechanical integration, CAD modelling and rapid prototyping.</p>
+        <div class="tags">
+            <span>Mechanical Design</span>
+            <span>CAD</span>
+            <span>Prototyping</span>
+        </div>
+    </section>
+
+    <section class="gokart-album robotics-album" aria-labelledby="robotics-album-title">
+        <div class="gokart-album-heading">
+            <div>
+                <p class="eyebrow">PROJECT ALBUM</p>
+                <h2 id="robotics-album-title">Team Srishti Gallery</h2>
             </div>
-        </a>
+            <p class="gokart-counter robotics-counter" aria-live="polite"></p>
+        </div>
+        <p class="gokart-instruction">Click the right side to move forward or the left side to go backward.</p>
+        <div class="gokart-stack robotics-stack">
+            <button class="gokart-card robotics-card" type="button" data-caption="RV26 rover CAD model" aria-label="Move to next robotics photo"><img src="images/cad-models/RV26.JPG" alt="CAD model of the RV26 rover"></button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Team Srishti group" aria-label="Move to next robotics photo"><img src="images/robotics/team_srishti/group.jpg" alt="Team Srishti group"></button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Rover team" aria-label="Move to next robotics photo"><img src="images/robotics/team_srishti/rover_team.jpg" alt="Rover team"></button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Team meeting" aria-label="Move to next robotics photo"><img src="images/robotics/team_srishti/meet.jpg" alt="Team meeting"></button>
+            <button class="gokart-card robotics-card" type="button" data-caption="IISc visit" aria-label="Move to next robotics photo"><img src="images/robotics/team_srishti/iisc.jpg" alt="IISc visit"></button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Alumni team" aria-label="Move to next robotics photo"><img src="images/robotics/team_srishti/alumni.jpg" alt="Alumni team"></button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Team Srishti" aria-label="Move to next robotics photo"><img src="images/robotics/team_srishti/team.jpg" alt="Team Srishti"></button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Robotics rover" aria-label="Move to next robotics photo"><img src="images/robotics/team_srishti/robots.jpg" alt="Robotics rover"></button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Rover v1" aria-label="Move to next robotics photo"><img src="images/robotics/team_srishti/rover_v1.JPG" alt="Rover v1"></button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Rover development" aria-label="Move to next robotics photo"><img src="images/robotics/team_srishti/rover_me.JPG" alt="Rover development"></button>
+            <button class="gokart-card robotics-card" type="button" data-caption="Tracked rover" aria-label="Move to next robotics photo"><img src="images/robotics/team_srishti/trackk_rover.jpg" alt="Tracked rover"></button>
+            <button class="gokart-card robotics-card" type="button" data-caption="RV26 rover" aria-label="Move to next robotics photo"><img src="images/robotics/team_srishti/rv26.jpeg" alt="RV26 rover"></button>
+        </div>
+    </section>
+
+    <section class="project-intro">
+        <h2>Competition & Engineering Experience</h2>
+        <ul class="detail-list">
+            <li>ISNEE National Gokart Design Challenge 2024 — National Rank 4.</li>
+            <li>National Gokart Design & Manufacturing Challenge 2024 — Overall Second Prize.</li>
+            <li>Mobile rover mechanical design, robotic arm development, CAD modelling and prototyping.</li>
+        </ul>
+        <a class="button" href="cad-models.html">Explore the separate CAD Models gallery</a>
     </section>
 </main>
 
